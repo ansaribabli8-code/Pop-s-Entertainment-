@@ -1,0 +1,6 @@
+{
+  "name": "Pop's Entertainment",
+  "description": "Premium black and gold cinematic OTT streaming showcase featuring Movies, Web Series, Live TV demos, Reality Shows, News, Sports, POP'S Originals, Watchlist, Demo Player, Membership Plans, and an Admin Dashboard Demo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
